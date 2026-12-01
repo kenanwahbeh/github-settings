@@ -31,7 +31,7 @@ jobs:
         run: pytest --benchmark-only --benchmark-autosave --benchmark-json=.benchmarks/current.json
       - name: Compare and comment (no publication)
         if: ${{ hashFiles('**/*benchmark*.py') != '' }}
-        uses: benchmark-action/github-action-benchmark@49efc295c639840069791d8d1f47a24b5e8c7f34 # v1.6.1
+        uses: benchmark-action/github-action-benchmark@4322e5726e6334590d251fc4f92bec0efafc45dc # v1.22.2
         with:
           tool: 'pytest'
           output-file-path: .benchmarks/current.json
@@ -64,7 +64,7 @@ jobs:
         run: pytest --benchmark-only --benchmark-autosave --benchmark-json=.benchmarks/current.json
       - name: Publish main baseline
         if: ${{ hashFiles('**/*benchmark*.py') != '' }}
-        uses: benchmark-action/github-action-benchmark@49efc295c639840069791d8d1f47a24b5e8c7f34 # v1.6.1
+        uses: benchmark-action/github-action-benchmark@4322e5726e6334590d251fc4f92bec0efafc45dc # v1.22.2
         with:
           tool: 'pytest'
           output-file-path: .benchmarks/current.json
